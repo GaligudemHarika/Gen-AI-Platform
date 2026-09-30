@@ -1,0 +1,102 @@
+﻿# ==========================================
+# Node.js / npm
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Environment files / secrets
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Build / production files
+# ==========================================
+
+dist/
+build/
+coverage/
+
+# ==========================================
+# Backend generated files
+# ==========================================
+
+backend/uploads/
+backend/reports/
+
+# Generated PDF and PowerPoint files
+backend/*.pdf
+backend/*.pptx
+
+# ==========================================
+# Test files
+# ==========================================
+
+backend/test.*
+backend/test-*
+backend/*.exe
+backend/*.mp3
+backend/*.mp4
+backend/testBart.js
+backend/test-image.jpg
+
+# ==========================================
+# Python
+# ==========================================
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environment
+backend/paddle_env/
+venv/
+.venv/
+env/
+
+# OCR / Python generated files
+backend/*.traineddata
+
+# ==========================================
+# Machine Learning model binaries
+# ==========================================
+
+backend/models/*.bin
+backend/models/t5-small/onnx/*.onnx
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+
+# ==========================================
+# VS Code
+# ==========================================
+
+.vscode/
+
+# ==========================================
+# Operating system files
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Temporary files
+# ==========================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
